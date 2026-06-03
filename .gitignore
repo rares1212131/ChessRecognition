@@ -1,0 +1,35 @@
+# Build output
+x64/
+Debug/
+Release/
+*.obj
+*.pdb
+*.ilk
+*.pch
+*.exe
+*.log
+*.tlog
+*.lastbuildstate
+*.recipe
+
+# Visual Studio intermediates
+OpenCVAp.*/
+.vs/
+*.vcxproj.user
+
+# Third-party libraries (too big for GitHub)
+OpenCV/
+doc/
+
+# Assets
+Images/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+Thumbs.db
+.DS_Store
